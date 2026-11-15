@@ -1,0 +1,13 @@
+.venv/
+dist/
+release/
+__pycache__/
+*.tmp
+.env
+
+update-review.json
+
+.openai/
+.DS_Store
+.env.*
+!.env.example

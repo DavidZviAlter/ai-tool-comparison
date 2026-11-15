@@ -1,0 +1,678 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-09",
+  "status": "capability_catalog_not_quality_ranking",
+  "scope": "Four products; one free and one paid plan each. Other tiers are not yet covered.",
+  "sources": [
+    {
+      "id": "openai",
+      "url": "https://chatgpt.com/pricing/",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "anthropic",
+      "url": "https://claude.com/pricing",
+      "accessed_on": "2026-11-09",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "google",
+      "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+      "accessed_on": "2026-11-09",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "google-plans",
+      "url": "https://one.google.com/about/google-ai-plans/",
+      "accessed_on": "2026-10-31",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "perplexity",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "accessed_on": "2026-11-09",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "perplexity-pro",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "openai-images",
+      "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "openai-free",
+      "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "accessed_on": "2026-11-09",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "claude-images",
+      "url": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "claude-vision",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "claude-projects",
+      "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "gemini-images",
+      "url": "https://support.google.com/gemini/answer/14286560?hl=en",
+      "accessed_on": "2026-11-05",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "perplexity-images",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10354781-generating-images-with-perplexity",
+      "accessed_on": "2026-11-09",
+      "kind": "vendor_documentation"
+    },
+    {
+      "id": "openai-plus-help",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "accessed_on": "2026-11-09",
+      "kind": "vendor_documentation"
+    }
+  ],
+  "products": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "provider_id": "openai"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "provider_id": "anthropic"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "provider_id": "google"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "provider_id": "perplexity"
+    }
+  ],
+  "plans": [
+    {
+      "id": "chatgpt-free",
+      "product_id": "chatgpt",
+      "name": "Free",
+      "is_free": true,
+      "source_id": "openai",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": 0,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "free_tier"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "limited",
+          "source_id": "openai",
+          "note": "Limited Codex access.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_generation": {
+          "status": "limited",
+          "source_id": "openai",
+          "note": "Limited image creation.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_editing": {
+          "status": "limited",
+          "source_id": "openai-images",
+          "note": "Upload an image or edit a generated image with instructions. Available on all tiers; usage limits apply.",
+          "note_he": "אפשר להעלות תמונה או לערוך תמונה שנוצרה באמצעות הנחיות. זמין בכל המסלולים, בכפוף למגבלות שימוש.",
+          "reviewed_on": "2026-11-05"
+        },
+        "research_mode": {
+          "status": "limited",
+          "source_id": "openai",
+          "note": "Limited deep research.",
+          "reviewed_on": "2026-10-31"
+        },
+        "file_uploads": {
+          "status": "limited",
+          "source_id": "openai",
+          "note": "Limited messages with uploads.",
+          "reviewed_on": "2026-10-31"
+        }
+      },
+      "published_model_labels": [
+        "GPT-6"
+      ],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "model_label_conflict": "Official pricing names GPT-6, the Free FAQ names GPT-5.6 Luna, and Artificial Analysis reports GPT-5.6 Luna (max). These labels have not been reconciled.",
+      "usage_limits": {
+        "note": "Everyday text chats have no fixed cap; files, images and analysis have separate limits.",
+        "source_id": "openai-free",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "chatgpt-plus",
+      "product_id": "chatgpt",
+      "name": "Plus",
+      "is_free": false,
+      "source_id": "openai",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "not_verified_for_region"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "available",
+          "source_id": "openai",
+          "note": "Expanded Codex usage; limits apply.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_generation": {
+          "status": "available",
+          "source_id": "openai",
+          "note": "Image creation included; limits apply.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_editing": {
+          "status": "available",
+          "source_id": "openai-images",
+          "note": "Upload an image or edit a generated image with instructions. Available on all tiers; usage limits apply.",
+          "note_he": "אפשר להעלות תמונה או לערוך תמונה שנוצרה באמצעות הנחיות. זמין בכל המסלולים, בכפוף למגבלות שימוש.",
+          "reviewed_on": "2026-11-05"
+        },
+        "research_mode": {
+          "status": "available",
+          "source_id": "openai",
+          "note": "Expanded deep research.",
+          "reviewed_on": "2026-10-31"
+        },
+        "file_uploads": {
+          "status": "available",
+          "source_id": "openai",
+          "note": "Expanded uploads.",
+          "reviewed_on": "2026-10-31"
+        }
+      },
+      "published_model_labels": [
+        "GPT-6"
+      ],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "usage_limits": {
+        "note": "Higher model and tool limits than Free; caps vary with demand. API billing is separate.",
+        "source_id": "openai-plus-help",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "claude-free",
+      "product_id": "claude",
+      "name": "Free",
+      "is_free": true,
+      "source_id": "anthropic",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": 0,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "free_tier"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "limited",
+          "source_id": "anthropic",
+          "note": "Artifacts and code execution are included with Free usage limits. Claude Code is a separate feature requiring a paid plan.",
+          "note_he": "Artifacts והרצת קוד כלולים בכפוף למגבלות החינם. Claude Code הוא כלי נפרד שדורש מסלול בתשלום.",
+          "reviewed_on": "2026-11-05"
+        },
+        "image_generation": {
+          "status": "not_included",
+          "source_id": "claude-images",
+          "note": "No native photo or illustration generator. HTML/SVG visuals and code-generated charts are supported.",
+          "note_he": "אין מחולל מובנה לתצלומים או איורים. אפשר ליצור תרשימים ותצוגות באמצעות HTML, SVG וקוד.",
+          "reviewed_on": "2026-11-05"
+        },
+        "image_editing": {
+          "status": "not_included",
+          "source_id": "claude-vision",
+          "note": "No native generative image editing. Image analysis and code-based file manipulation are separate capabilities.",
+          "note_he": "אין עריכת תמונות גנרטיבית מובנית. ניתוח תמונות ושינוי קבצים באמצעות קוד הם יכולות נפרדות.",
+          "reviewed_on": "2026-11-05"
+        },
+        "research_mode": {
+          "status": "not_included",
+          "source_id": "anthropic",
+          "note": "Research mode excluded; web search is available.",
+          "reviewed_on": "2026-10-31"
+        },
+        "file_uploads": {
+          "status": "limited",
+          "source_id": "claude-projects",
+          "note": "Upload documents to project knowledge. Free accounts support up to five projects; plan usage limits apply.",
+          "note_he": "אפשר להעלות מסמכים לפרויקטים. בחשבון חינמי ניתן ליצור עד חמישה פרויקטים, בכפוף למגבלות השימוש.",
+          "reviewed_on": "2026-11-05"
+        }
+      },
+      "published_model_labels": [
+        "Sonnet",
+        "Haiku"
+      ],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "usage_limits": {
+        "note": "Limited usage in five-hour and weekly windows. Chat length and files affect usage.",
+        "source_id": "anthropic",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "claude-pro",
+      "product_id": "claude",
+      "name": "Pro",
+      "is_free": false,
+      "source_id": "anthropic",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "not_verified_for_region"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "available",
+          "source_id": "anthropic",
+          "note": "Claude Code included; usage limits apply.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_generation": {
+          "status": "not_included",
+          "source_id": "claude-images",
+          "note": "No native photo or illustration generator. HTML/SVG visuals and code-generated charts are supported.",
+          "note_he": "אין מחולל מובנה לתצלומים או איורים. אפשר ליצור תרשימים ותצוגות באמצעות HTML, SVG וקוד.",
+          "reviewed_on": "2026-11-05"
+        },
+        "image_editing": {
+          "status": "not_included",
+          "source_id": "claude-vision",
+          "note": "No native generative image editing. Image analysis and code-based file manipulation are separate capabilities.",
+          "note_he": "אין עריכת תמונות גנרטיבית מובנית. ניתוח תמונות ושינוי קבצים באמצעות קוד הם יכולות נפרדות.",
+          "reviewed_on": "2026-11-05"
+        },
+        "research_mode": {
+          "status": "available",
+          "source_id": "anthropic",
+          "note": "Research mode included.",
+          "reviewed_on": "2026-10-31"
+        },
+        "file_uploads": {
+          "status": "available",
+          "source_id": "claude-projects",
+          "note": "Upload documents to project knowledge. Free accounts support up to five projects; plan usage limits apply.",
+          "note_he": "אפשר להעלות מסמכים לפרויקטים. בחשבון חינמי ניתן ליצור עד חמישה פרויקטים, בכפוף למגבלות השימוש.",
+          "reviewed_on": "2026-11-05"
+        }
+      },
+      "published_model_labels": [
+        "Opus",
+        "Sonnet",
+        "Haiku"
+      ],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "usage_limits": {
+        "note": "More usage than Free in five-hour and weekly windows; includes Claude Code.",
+        "source_id": "anthropic",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "gemini-free",
+      "product_id": "gemini",
+      "name": "Free",
+      "is_free": true,
+      "source_id": "google",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": 0,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "free_tier"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "available",
+          "source_id": "google",
+          "note": "Canvas included; not a claim about a separate coding agent.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_generation": {
+          "status": "limited",
+          "source_id": "gemini-images",
+          "note": "Nano Banana 2 image generation. Downloads: 1K without an AI plan, 2K with a paid AI plan. Availability restrictions apply.",
+          "note_he": "יצירת תמונות עם Nano Banana 2. הורדה ברזולוציית 1K בחינם ו־2K במסלול AI בתשלום, בכפוף לתנאי הזמינות.",
+          "reviewed_on": "2026-11-05"
+        },
+        "image_editing": {
+          "status": "limited",
+          "source_id": "gemini-images",
+          "note": "Upload images and request edits. Editing requires age 18+ and a supported country/language; plan limits apply.",
+          "note_he": "אפשר להעלות תמונות ולבקש שינויים. העריכה דורשת גיל 18 ומעלה ומדינה ושפה נתמכות, בכפוף למגבלות המסלול.",
+          "reviewed_on": "2026-11-05"
+        },
+        "research_mode": {
+          "status": "limited",
+          "source_id": "google",
+          "note": "Deep Research is included without an AI plan, subject to compute limits and possible unavailability at peak demand.",
+          "note_he": "Deep Research כלול גם ללא מסלול AI בתשלום, בכפוף למגבלות שימוש ולזמינות בעומס.",
+          "reviewed_on": "2026-11-05"
+        },
+        "file_uploads": {
+          "status": "available",
+          "source_id": "google",
+          "note": "Uploaded-file context listed as 32k tokens; limits apply.",
+          "reviewed_on": "2026-10-31"
+        }
+      },
+      "published_model_labels": [],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "usage_limits": {
+        "note": "Standard compute allowance; 32K context. Five-hour and weekly limits apply.",
+        "source_id": "google",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "gemini-google-ai-pro",
+      "product_id": "gemini",
+      "name": "Google AI Pro",
+      "is_free": false,
+      "source_id": "google",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "not_verified_for_region"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "available",
+          "source_id": "google",
+          "note": "Canvas included.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_generation": {
+          "status": "available",
+          "source_id": "gemini-images",
+          "note": "Nano Banana 2 image generation. Downloads: 1K without an AI plan, 2K with a paid AI plan. Availability restrictions apply.",
+          "note_he": "יצירת תמונות עם Nano Banana 2. הורדה ברזולוציית 1K בחינם ו־2K במסלול AI בתשלום, בכפוף לתנאי הזמינות.",
+          "reviewed_on": "2026-11-05"
+        },
+        "image_editing": {
+          "status": "available",
+          "source_id": "gemini-images",
+          "note": "Upload images and request edits. Editing requires age 18+ and a supported country/language; plan limits apply.",
+          "note_he": "אפשר להעלות תמונות ולבקש שינויים. העריכה דורשת גיל 18 ומעלה ומדינה ושפה נתמכות, בכפוף למגבלות המסלול.",
+          "reviewed_on": "2026-11-05"
+        },
+        "research_mode": {
+          "status": "available",
+          "source_id": "google-plans",
+          "note": "Expanded Deep Research access.",
+          "reviewed_on": "2026-10-31"
+        },
+        "file_uploads": {
+          "status": "available",
+          "source_id": "google",
+          "note": "Uploaded-file context listed as 1 million tokens; limits apply.",
+          "reviewed_on": "2026-10-31"
+        }
+      },
+      "published_model_labels": [
+        "Gemini 4 Argon",
+        "Gemini 3.1 Pro"
+      ],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "model_labels_source_id": "google-plans",
+      "usage_limits": {
+        "note": "4x the standard compute allowance; 1M context. Five-hour and weekly limits apply.",
+        "source_id": "google",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "perplexity-free",
+      "product_id": "perplexity",
+      "name": "Free",
+      "is_free": true,
+      "source_id": "perplexity",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": 0,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "free_tier"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "not_included",
+          "source_id": "perplexity",
+          "note": "File and App Creation is excluded from Free. Ordinary chat can still help explain or write code.",
+          "note_he": "יצירת קבצים ואפליקציות אינה כלולה בחינם. השיחה הרגילה עדיין יכולה לסייע בכתיבה ובהסבר של קוד.",
+          "reviewed_on": "2026-11-05"
+        },
+        "image_generation": {
+          "status": "unknown",
+          "source_id": "perplexity-images",
+          "conflicting_source_ids": [
+            "perplexity-images",
+            "perplexity"
+          ],
+          "note": "The image guide allows limited Free use; the plan table excludes image generation. Free image access is unresolved.",
+          "reviewed_on": "2026-11-09"
+        },
+        "image_editing": {
+          "status": "unknown",
+          "source_id": "perplexity-images",
+          "conflicting_source_ids": [
+            "perplexity-images",
+            "perplexity"
+          ],
+          "note": "The image guide allows limited Free use; the plan table excludes image generation. Free image access is unresolved.",
+          "reviewed_on": "2026-11-09"
+        },
+        "research_mode": {
+          "status": "limited",
+          "source_id": "perplexity",
+          "note": "The published plan table lists one Research query per month and three Pro Searches per day; limits may change.",
+          "note_he": "טבלת המסלולים מציינת שאילתת Research אחת בחודש ושלושה חיפושי Pro ביום; המכסות עשויות להשתנות.",
+          "reviewed_on": "2026-11-05"
+        },
+        "file_uploads": {
+          "status": "limited",
+          "source_id": "perplexity",
+          "note": "Basic file uploads are limited.",
+          "reviewed_on": "2026-10-31"
+        }
+      },
+      "published_model_labels": [],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "usage_limits": {
+        "note": "3 Pro Searches/day and 1 Research query/month; file uploads are limited.",
+        "source_id": "perplexity",
+        "reviewed_on": "2026-11-09"
+      }
+    },
+    {
+      "id": "perplexity-pro",
+      "product_id": "perplexity",
+      "name": "Pro",
+      "is_free": false,
+      "source_id": "perplexity-pro",
+      "verified_on": "2026-10-31",
+      "region": "not_verified_for_specific_region",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "billing_period": null,
+        "tax_included": null,
+        "status": "not_verified_for_region"
+      },
+      "capabilities": {
+        "coding_workspace": {
+          "status": "available",
+          "source_id": "perplexity-pro",
+          "note": "Create files and apps supports simple web applications; not equivalent to an IDE agent.",
+          "reviewed_on": "2026-10-31"
+        },
+        "image_generation": {
+          "status": "limited",
+          "source_id": "perplexity-images",
+          "note": "Limited high-quality generations plus additional medium-quality options; rolling reset.",
+          "reviewed_on": "2026-11-09"
+        },
+        "image_editing": {
+          "status": "limited",
+          "source_id": "perplexity-images",
+          "note": "Edit or regenerate images in the same thread; each edit uses the image-generation allowance.",
+          "reviewed_on": "2026-11-09"
+        },
+        "research_mode": {
+          "status": "available",
+          "source_id": "perplexity-pro",
+          "note": "Research mode chooses models automatically.",
+          "reviewed_on": "2026-10-31"
+        },
+        "file_uploads": {
+          "status": "available",
+          "source_id": "perplexity-pro",
+          "note": "Increased file uploads.",
+          "reviewed_on": "2026-10-31"
+        }
+      },
+      "published_model_labels": [
+        "GPT-5.2",
+        "Claude Sonnet 4.6",
+        "Gemini 3.1 Pro"
+      ],
+      "benchmark_mapping": {
+        "status": "unverified",
+        "observation_ids": [],
+        "reason": "Product plan, model version and tested configuration equivalence not established."
+      },
+      "usage_limits": {
+        "note": "Weekly search/upload limits and monthly Research/app-creation limits; exact quotas are not listed.",
+        "source_id": "perplexity",
+        "reviewed_on": "2026-11-09"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "everyday",
+      "name": {
+        "en": "Everyday work",
+        "he": "עבודה יומיומית"
+      },
+      "features": [
+        "file_uploads"
+      ]
+    },
+    {
+      "id": "coding",
+      "name": {
+        "en": "Coding",
+        "he": "כתיבת קוד"
+      },
+      "features": [
+        "coding_workspace",
+        "file_uploads"
+      ]
+    },
+    {
+      "id": "images",
+      "name": {
+        "en": "Image creation and editing",
+        "he": "תמונות"
+      },
+      "features": [
+        "image_generation",
+        "image_editing"
+      ]
+    },
+    {
+      "id": "research",
+      "name": {
+        "en": "Research",
+        "he": "מחקר"
+      },
+      "features": [
+        "research_mode",
+        "file_uploads"
+      ]
+    }
+  ],
+  "review_scope": "Targeted usage-limit and Perplexity image review on 2026-11-09. Other facts retain their individual dates; this is not a complete re-review."
+}

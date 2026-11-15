@@ -1,0 +1,8 @@
+{
+  "name": "ai-tool-comparison",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test_fit.cjs test_models.cjs test_summary.cjs"
+  }
+}
