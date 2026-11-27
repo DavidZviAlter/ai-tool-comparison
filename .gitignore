@@ -11,3 +11,6 @@ update-review.json
 .DS_Store
 .env.*
 !.env.example
+
+# local backups made by import_snapshot.py
+*.prev.json

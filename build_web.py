@@ -14,6 +14,7 @@ for name in ('index.html','app.js','evidence.js','fit.js','models.js','summary.j
 blob=json.dumps(catalog,ensure_ascii=False,separators=(',',':'))
 (out/'catalog.json').write_text(blob,encoding='utf-8')
 write_payload(catalog,out/'data.js')
-print('Built docs:',sum(p.stat().st_size for p in out.iterdir() if p.is_file()),'bytes')
+shutil.copytree(root/'web'/'fonts',out/'fonts',dirs_exist_ok=True)
+print('Built docs:',sum(p.stat().st_size for p in out.rglob('*') if p.is_file()),'bytes')
 
 (out/'.nojekyll').write_text('',encoding='utf-8')
